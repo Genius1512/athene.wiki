@@ -40,6 +40,23 @@ $ Athene.exe data search mustermann
 Results:
     max.mustermann
     hans.mustermann
+```
+
+##### api
+
+Launch an api on \<ip; default="127.0.0.1"\>:\<port; default=8000\>: `$ Athene.exe data api <ip\> <port>` \
+
+You can get data by making a GET request to \<ip\>:\<port\>/data/\<identifier\>.
+![Data](https://github.com/Genius1512/athene/blob/master/docs/data/api_data.png)
+
+#### Menu
+
+Get the current menu in the canteen: `$ Athene.exe menu`
+
+#### Timetable
+
+Get the weekly timetable of a class: `$ Athene.exe timetable <class name>` \
+This does not show cancelled and modified lessons
 
 ## Athene Webpage
 
