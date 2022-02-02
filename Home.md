@@ -31,6 +31,16 @@ max.mustermann's profile:
     hash: unknown
 ```
 
+##### search
+
+You can search through the data using `$ Athene.exe data search <search term>` \
+Example:
+```batch
+$ Athene.exe data search mustermann
+Results:
+    max.mustermann
+    hans.mustermann
+
 ## Athene Webpage
 
 Not implemented yet
