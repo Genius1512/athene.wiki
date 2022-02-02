@@ -9,7 +9,27 @@ This is the official Athene wiki page.
 
 ## Athene as an executable
 
-Not implemented yet
+The Athene.exe file is located in /bin/Athene.exe. It is a Command Line application and currently you have to open it through the console.
+```batch
+$ Athene.exe (args)
+```
+
+### Commands
+
+#### data
+
+##### get
+
+To get a user's profile, run `$ Athene.exe data get <identifier>` \
+Example:
+```batch
+$ Athene.exe data get max.mustermann
+max.mustermann's profile:
+    name: Mustermann, Max
+    id: 696969
+    class: unknown
+    hash: unknown
+```
 
 ## Athene Webpage
 
